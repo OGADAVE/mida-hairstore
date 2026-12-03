@@ -2,7 +2,7 @@
 export const CONFIG = {
   // Paystack dashboard > Settings > API Keys. Use pk_test_... to test, pk_live_... to go live.
   // Never put your SECRET key (sk_...) in this file.
-  paystackPublicKey: "pk_test_REPLACE_WITH_YOUR_PUBLIC_KEY",
+  paystackPublicKey: "pk_live_aa4aed7e579b8b831936c81362e4794c3c3d9342",
   whatsapp: "2347025849100",
   firebase: {
     apiKey: "AIzaSyCOeH-lUEkvO68Tfob__RMa1jROfucKRHA",
