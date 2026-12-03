@@ -51,7 +51,7 @@ function render() {
         <p class="desc">${esc(p.desc)}</p>
         <p class="price">${naira(p.price)}</p>
         <button class="btn gold" data-id="${esc(p.id)}">Order now</button>
-        <p class="note"><i class="fa-solid fa-lock"></i> Pay online with Paystack or order on WhatsApp</p>
+        <p class="note"><i class="fa-solid fa-lock"></i> Pay online or order on WhatsApp</p>
       </div>
     </article>`).join("");
   schema();
