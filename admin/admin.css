@@ -72,4 +72,6 @@ button:hover {
 }
 .product-card button.edit-btn {
   background: #4caf50;
-}
+}.dashboard-main section{margin-bottom:40px}.hint{color:#b8b8b8;font-size:.85rem}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:8px;border-bottom:1px solid #333;text-align:left;vertical-align:top}
+.paid{color:#25d366}
